@@ -39,11 +39,11 @@ Also in this portfolio:
 [aws-ebs-audit-toolkit](https://github.com/jasjohal200/aws-ebs-audit-toolkit)
 (scripts to audit AWS EBS volumes for waste, risk, and cost).
 
-A note on origins: some projects in this portfolio list Jas Johal
-(@jasjohal200) and Mahmoud Hachem (@mhachem110) as project contributors,
-with original repositories under mhachem110 and attribution kept in each
-repository. The two pinned projects at the top of the table are original
-builds created for this portfolio.
+A note on origins: six projects in this portfolio adapt earlier work by a
+contributor whose personal identifiers are omitted by agreement. Their
+repositories retain the contribution history and document Jas's portfolio
+work. The two pinned projects at the top of the table are original builds
+created for this portfolio.
 
 ## Skills
 
